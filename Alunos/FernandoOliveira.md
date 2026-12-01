@@ -1,36 +1,18 @@
-\# Fernando Oliveira
+# Fernando Oliveira
 
+## Curso
 
+Técnico em Informática para Web
 
-\## Curso
+## Interesses
 
+- Comer
+- Carros
 
+## Projetos
 
-\[técnico em informática para web]
+- Estou aprendendo Git e GitHub, fiz fork, clone, branch e pull request.
 
+## Link do Perfil
 
-
-\## Interesses
-
-
-
-\- \[Comer]
-
-\- \[Carros
-
-
-
-\## Projetos
-
-
-
-\- Estou aprendendo Git e GitHub, fiz fork, clone, branch e pull request.
-
-
-
-\## Link do Perfil
-
-
-
-\[Fernando Oliveira](https:vaziovaziogithub.comvaziofernandocoliveira17-cmd)
-
+[Fernando Oliveira](https://github.com/fernandocoliveira17-cmd)
